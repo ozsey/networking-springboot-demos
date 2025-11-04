@@ -1,0 +1,23 @@
+Tugas: POST Restful (WEB SERVICE)
+Buatlah service untuk sebuah aplikasi (aplikasi bebas)
+dengan ketentuan minimal ada 10 service yang membentuk gambaran alur sistem
+
+(Bocotea.)
+Website App, pemesanan minuman teh dengan berbagai varian
+gunakan: 
+java maven, html, css, javascript, bootstrap@5.3.3, mongodb 
+buatkan struktur filenya profesional!
+---------------------------------------------------------------------------
+
+[ BOCOTEA ]
+
+Tampilan:
+interaktif, modern, simpel 
+
+Warna:
+(Putih, hitam, abu-abu)
+
+gunakan:
+bootstrap@5.3.3, javascript, css
+
+buatkan struktur filenya profesional!
